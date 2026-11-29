@@ -3,6 +3,7 @@
 ## [Sin publicar]
 
 ### Documentación
+- README: insignias bajo el título (Pruebas, NuGet DteChile, Descargas en NuGet, Packagist saraivaruas/dte-chile, Licencia MIT, PHP 8.3+, .NET 8 y 10).
 - README: diagrama del flujo de emisión de un documento.
 
 ## 0.4.0 — 2026-10
