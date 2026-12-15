@@ -19,8 +19,9 @@ jobs:
       - name: Armar la copia
         run: |
           mkdir out
-          cp -r schemas spec tools docs LICENSE README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md out/
+          cp -r schemas spec tools docs LICENSE README.md CHANGELOG.md CONTRIBUTING.md CODE_OF_CONDUCT.md SECURITY.md out/
           mkdir -p out/.github/workflows
+          cp -r .github/ISSUE_TEMPLATE .github/PULL_REQUEST_TEMPLATE.md out/.github/
           cp .github/dist/ci-${{ matrix.destino }}.yml out/.github/workflows/ci.yml
           if [ "${{ matrix.destino }}" = php ]; then cp -r php out/php; cp .github/dist/composer.root.json out/composer.json; else cp -r dotnet out/dotnet; fi
       - name: Subir al repo de distribución
