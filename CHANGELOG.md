@@ -9,6 +9,7 @@
 ### Documentación
 - README: insignias bajo el título (Pruebas, NuGet DteChile, Descargas en NuGet, Packagist saraivaruas/dte-chile, Licencia MIT, PHP 8.3+, .NET 8 y 10).
 - README: diagrama del flujo de emisión de un documento.
+- README: invitación a colaborar, con enlaces a los issues para una primera contribución y a los que piden ayuda.
 
 ## 0.4.0 — 2026-10
 - **Folios en su base de datos:** `PdoFolios` (PHP, cualquier base con PDO) y `DbFolios` (C#, cualquier `DbConnection`). Reserva cada folio con una actualización condicional, sin bloqueos largos, así dos servidores nunca entregan el mismo folio.
