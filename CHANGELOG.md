@@ -2,6 +2,9 @@
 
 ## [Sin publicar]
 
+### Cambiado
+- La sincronización con `dte-chile-php` y `dte-chile-dotnet` copia también el código de conducta y las plantillas de *issue* y de *pull request*.
+
 ### Agregado
 - `CODE_OF_CONDUCT.md`: código de conducta del proyecto.
 - Plantillas de *issue* (error y mejora, con el aviso de no publicar certificados ni datos reales) y de *pull request* con la lista de verificación de `CONTRIBUTING.md`.
