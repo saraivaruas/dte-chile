@@ -4,6 +4,7 @@
 
 ### Agregado
 - `CODE_OF_CONDUCT.md`: código de conducta del proyecto.
+- Plantillas de *issue* (error y mejora, con el aviso de no publicar certificados ni datos reales) y de *pull request* con la lista de verificación de `CONTRIBUTING.md`.
 
 ### Documentación
 - README: insignias bajo el título (Pruebas, NuGet DteChile, Descargas en NuGet, Packagist saraivaruas/dte-chile, Licencia MIT, PHP 8.3+, .NET 8 y 10).
